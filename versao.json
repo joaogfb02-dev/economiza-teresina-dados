@@ -1,14 +1,14 @@
 {
   "app": "economiza-teresina",
-  "verifiedOn": "2026-12-17",
-  "generatedAt": "2026-12-17T19:02:50.014133Z",
-  "sha256": "dda79e04b312fca39e8aa28c848241e65052120db1d4fe6e031cceafbde1e027",
+  "verifiedOn": "2026-12-18",
+  "generatedAt": "2026-12-18T07:26:08.474557Z",
+  "sha256": "33cd62d086b87b383310122080385f4c7329e74058105bc005966fc4223100be",
   "counts": {
     "markets": 8,
     "units": 75,
-    "prices": 3084,
-    "products": 3074,
-    "highlights": 395,
+    "prices": 3131,
+    "products": 3118,
+    "highlights": 402,
     "marketsWithPrice": 7,
     "heldOut": 0
   }
