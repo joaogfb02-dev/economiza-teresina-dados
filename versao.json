@@ -1,17 +1,17 @@
 {
   "app": "economiza-teresina",
-  "verifiedOn": "2026-12-20",
-  "generatedAt": "2026-12-20T14:26:00.154201Z",
-  "sha256": "fee6523d464f6a0d66049fa1ade805f2c46a23e5005a5b732c4f7fc63ad6d09d",
+  "verifiedOn": "2026-12-21",
+  "generatedAt": "2026-12-21T07:45:24.099101Z",
+  "sha256": "ad336cd6ad94f572c5324264906e283b83189050e24b2d54b822c71e1f69ace3",
   "appVersionCode": 7,
   "appVersionName": "1.5",
   "counts": {
     "markets": 8,
     "units": 75,
-    "prices": 3939,
-    "products": 3935,
-    "highlights": 1130,
-    "marketsWithPrice": 6,
-    "heldOut": 0
+    "prices": 3732,
+    "products": 3701,
+    "highlights": 1096,
+    "marketsWithPrice": 5,
+    "heldOut": 8
   }
 }
